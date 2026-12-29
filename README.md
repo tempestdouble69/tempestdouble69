@@ -1,16 +1,23 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**tempestdouble69/tempestdouble69** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="assets/header.svg" alt="tempestdouble69 — начинающий инди-разработчик" width="820">
 
-Here are some ideas to get you started:
+<br><br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/tempestdouble69"><img src="assets/link-github.svg" alt="GitHub" height="48"></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://t.me/pr1depr1nce"><img src="assets/link-telegram.svg" alt="Telegram @pr1depr1nce" height="48"></a>
+
+<br><br>
+
+<img src="assets/about.svg" alt="О себе" width="820">
+
+<br><br>
+
+<img src="assets/stack.svg" alt="Чем занимаюсь" width="820">
+
+<br><br>
+
+<img src="assets/footer.svg" alt="Новости о моей игре в Telegram" width="820">
+
+</div>
