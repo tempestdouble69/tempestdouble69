@@ -1,35 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="224" height="52" viewBox="0 0 224 52" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="48" viewBox="0 0 164 48" fill="none">
   <defs>
-    <linearGradient id="tgBg" x1="0" y1="0" x2="224" y2="52" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#141428"/>
-      <stop offset="100%" stop-color="#1d1b36"/>
-    </linearGradient>
-    <linearGradient id="tgBorder" x1="0" y1="0" x2="224" y2="52" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#5d5491"/>
-      <stop offset="50%" stop-color="#c9b8ff" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#b88ba4" stop-opacity="0.7"/>
+    <linearGradient id="tgBg" x1="0" y1="0" x2="164" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1b1829"/>
+      <stop offset="100%" stop-color="#241e36"/>
     </linearGradient>
     <linearGradient id="tgSheen" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#e6b8cb" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#e6b8cb" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#e6b8cb" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#d7c9ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#d7c9ff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#d7c9ff" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="tgClip">
-      <rect x="1" y="1" width="222" height="50" rx="13"/>
+      <rect width="164" height="48" rx="24"/>
     </clipPath>
   </defs>
 
-  <rect x="0.75" y="0.75" width="222.5" height="50.5" rx="13.5" fill="url(#tgBg)" stroke="url(#tgBorder)" stroke-width="1.2"/>
+  <rect width="164" height="48" rx="24" fill="url(#tgBg)"/>
 
   <g clip-path="url(#tgClip)">
-    <rect x="-120" y="0" width="90" height="52" fill="url(#tgSheen)" transform="skewX(-18)">
-      <animate attributeName="x" values="-120;295;295" keyTimes="0;0.35;1" dur="6.5s" begin="1.4s" repeatCount="indefinite"/>
+    <rect x="-90" y="0" width="70" height="48" fill="url(#tgSheen)" transform="skewX(-18)">
+      <animate attributeName="x" values="-90;235;235" keyTimes="0;0.35;1" dur="7s" begin="1.5s" repeatCount="indefinite"/>
     </rect>
   </g>
 
-  <circle cx="30" cy="26" r="15" fill="#231f42" stroke="#5a508e" stroke-width="1"/>
-  <path d="M37.4 18.6L21.6 24.7c-.7.28-.68 1.28.03 1.53l3.96 1.38 1.55 4.86c.22.68 1.07.88 1.57.37l2.24-2.32 4.18 3.06c.62.45 1.5.12 1.66-.63l2.63-12.63c.2-.95-.71-1.74-1.62-1.39ZM27.4 27.2l7.46-4.74c.19-.12.38.13.21.28l-6.12 5.66-.24 2.86-1.31-4.06Z" fill="#d7cbff"/>
+  <circle cx="27" cy="24" r="16" fill="#29233d"/>
+  <path d="M34.7 16.4L18.2 22.8c-.75.29-.73 1.35.03 1.62l4.15 1.44 1.62 5.08c.23.72 1.12.92 1.65.39l2.34-2.43 4.38 3.2c.64.47 1.56.13 1.73-.66l2.76-13.23c.21-.99-.75-1.82-1.7-1.45ZM24.2 25.4l7.82-4.96c.2-.13.4.14.22.3l-6.41 5.93-.25 3-1.38-4.27Z" fill="#b9a6ea"/>
 
-  <text x="55" y="23.5" fill="#f1f4fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.2">Telegram</text>
-  <text x="55" y="38.5" fill="#c9b8ff" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.8">@pr1depr1nce</text>
+  <text x="54" y="29.5" fill="#edeaf6" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0.15">Telegram</text>
 </svg>
