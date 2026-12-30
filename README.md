@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="tempestdouble69 — начинающий инди-разработчик" width="820">
+<img src="assets/header-v3.svg" alt="tempestdouble69 — начинающий инди-разработчик" width="820">
 
 <br>
 
