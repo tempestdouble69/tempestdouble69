@@ -1,93 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="260" viewBox="0 0 820 260" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="238" viewBox="0 0 820 238" fill="none">
   <defs>
-    <linearGradient id="abBg" x1="0" y1="0" x2="820" y2="260" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0d101b"/>
-      <stop offset="55%" stop-color="#121626"/>
-      <stop offset="100%" stop-color="#17192c"/>
+    <linearGradient id="abBg" x1="0" y1="0" x2="820" y2="238" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1b1829"/>
+      <stop offset="60%" stop-color="#1f1b30"/>
+      <stop offset="100%" stop-color="#251e38"/>
     </linearGradient>
-    <linearGradient id="abBorder" x1="0" y1="0" x2="820" y2="260" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#303857"/>
-      <stop offset="50%" stop-color="#5d5488" stop-opacity="0.7"/>
-      <stop offset="100%" stop-color="#2c334d"/>
+    <linearGradient id="abRule" x1="120" y1="0" x2="730" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#b9a6ea" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#e0b4ca" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#2b2540" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="abRule" x1="126" y1="0" x2="730" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#c9b8ff" stop-opacity="0.5"/>
-      <stop offset="55%" stop-color="#e6b8cb" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#2b3148" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="abTile" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#171b2d"/>
-      <stop offset="100%" stop-color="#131726"/>
-    </linearGradient>
-    <radialGradient id="abGlow" cx="0.88" cy="0.22" r="0.38">
-      <stop offset="0%" stop-color="#c9b8ff" stop-opacity="0.14"/>
-      <stop offset="60%" stop-color="#e6b8cb" stop-opacity="0.04"/>
-      <stop offset="100%" stop-color="#0d101b" stop-opacity="0"/>
+    <radialGradient id="abGlow" cx="0.9" cy="0.2" r="0.36">
+      <stop offset="0%" stop-color="#b9a6ea" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#1b1829" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="abClip">
-      <rect x="1" y="1" width="818" height="258" rx="18"/>
+      <rect width="820" height="238" rx="22"/>
     </clipPath>
   </defs>
 
-  <rect x="0.75" y="0.75" width="818.5" height="258.5" rx="18" fill="url(#abBg)" stroke="url(#abBorder)" stroke-width="1.2"/>
+  <rect width="820" height="238" rx="22" fill="url(#abBg)"/>
 
   <g clip-path="url(#abClip)">
-    <rect x="0" y="0" width="820" height="260" fill="url(#abGlow)"/>
-    <!-- Subtle drifting sakura petals -->
-    <g opacity="0.55">
+    <rect width="820" height="238" fill="url(#abGlow)"/>
+    <g opacity="0.5">
       <g>
-        <animateTransform attributeName="transform" type="translate" values="0,0; -18,52; -40,120" dur="10s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.7;0" dur="10s" repeatCount="indefinite"/>
-        <ellipse cx="735" cy="40" rx="5.5" ry="2.8" fill="#e6b8cb" transform="rotate(-28 735 40)"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -18,52; -40,115" dur="10.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.7;0" dur="10.5s" repeatCount="indefinite"/>
+        <ellipse cx="736" cy="38" rx="5.2" ry="2.6" fill="#e6b8cb" transform="rotate(-26 736 38)"/>
       </g>
       <g>
-        <animateTransform attributeName="transform" type="translate" values="0,0; -26,75; -52,150" dur="12.5s" begin="2.5s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.6;0" dur="12.5s" begin="2.5s" repeatCount="indefinite"/>
-        <ellipse cx="775" cy="18" rx="4.5" ry="2.3" fill="#dcd4ff" transform="rotate(20 775 18)"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -24,70; -48,136" dur="12.5s" begin="2.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.6;0" dur="12.5s" begin="2.8s" repeatCount="indefinite"/>
+        <ellipse cx="776" cy="18" rx="4.2" ry="2.1" fill="#d3c5f7" transform="rotate(18 776 18)"/>
       </g>
     </g>
   </g>
 
-  <!-- Section header -->
-  <circle cx="40" cy="39" r="4" fill="#c9b8ff">
+  <!-- Header -->
+  <circle cx="42" cy="37" r="4.2" fill="#b09de3">
     <animate attributeName="opacity" values="1;0.45;1" dur="3.4s" repeatCount="indefinite"/>
   </circle>
-  <text x="54" y="43.5" fill="#c9b8ff" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2.4">О СЕБЕ</text>
-  <line x1="126" y1="39" x2="730" y2="39" stroke="url(#abRule)" stroke-width="1"/>
+  <text x="58" y="41.5" fill="#b9a6ea" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="2.2">О СЕБЕ</text>
+  <line x1="126" y1="37" x2="730" y2="37" stroke="url(#abRule)" stroke-width="1"/>
 
-  <!-- Small black satin ribbon motif (Sora nod) -->
-  <g transform="translate(756,39)" opacity="0.88">
-    <path d="M0 0 C-7 -7 -16 -6 -15 0 C-16 6 -7 7 0 0 Z" fill="#1e2238" stroke="#6f669e" stroke-width="1"/>
-    <path d="M0 0 C7 -7 16 -6 15 0 C16 6 7 7 0 0 Z" fill="#1e2238" stroke="#6f669e" stroke-width="1"/>
-    <path d="M-2 2 L-7 11 L-2 9 L0 2 Z" fill="#1e2238" stroke="#6f669e" stroke-width="0.9"/>
-    <path d="M2 2 L7 11 L2 9 L0 2 Z" fill="#1e2238" stroke="#6f669e" stroke-width="0.9"/>
-    <circle cx="0" cy="0" r="2.8" fill="#e6b8cb"/>
+  <!-- Small delicate ribbon motif (Sora Kasugano) -->
+  <g transform="translate(758,37)" opacity="0.88">
+    <path d="M0 0 C-7 -6.5 -15 -5.5 -14 0 C-15 5.5 -7 6.5 0 0 Z" fill="#2a243e" stroke="#8574b8" stroke-width="1"/>
+    <path d="M0 0 C7 -6.5 15 -5.5 14 0 C15 5.5 7 6.5 0 0 Z" fill="#2a243e" stroke="#8574b8" stroke-width="1"/>
+    <path d="M-2 2 L-6.5 10 L-2 8 L0 2 Z" fill="#2a243e" stroke="#8574b8" stroke-width="0.9"/>
+    <path d="M2 2 L6.5 10 L2 8 L0 2 Z" fill="#2a243e" stroke="#8574b8" stroke-width="0.9"/>
+    <circle cx="0" cy="0" r="2.6" fill="#e6b8cb"/>
   </g>
 
-  <!-- About lines -->
+  <!-- About text -->
   <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15">
-    <rect x="38" y="75" width="6" height="6" rx="1.5" fill="#e6b8cb" transform="rotate(45 41 78)"/>
-    <text x="58" y="83" fill="#eef1fa">Мне <tspan fill="#c9b8ff" font-weight="700">16 лет</tspan> — начинающий инди-разработчик и <tspan fill="#e6b8cb" font-weight="600">вайбкодер</tspan>.</text>
+    <circle cx="42" cy="76" r="2.8" fill="#e6b8cb"/>
+    <text x="58" y="81" fill="#edeaf6">Мне <tspan fill="#b9a6ea" font-weight="700">16 лет</tspan> — начинающий инди-разработчик и <tspan fill="#e6b8cb" font-weight="600">вайбкодер</tspan>.</text>
 
-    <rect x="38" y="109" width="6" height="6" rx="1.5" fill="#c9b8ff" transform="rotate(45 41 112)"/>
-    <text x="58" y="117" fill="#d9dff2">Здесь буду выкладывать новости о своей игре, прогресс разработки и проекты.</text>
+    <circle cx="42" cy="108" r="2.8" fill="#b9a6ea"/>
+    <text x="58" y="113" fill="#cfc9e3">Здесь буду выкладывать новости о своей игре, прогресс разработки и проекты.</text>
 
-    <rect x="38" y="143" width="6" height="6" rx="1.5" fill="#9fb2e8" transform="rotate(45 41 146)"/>
-    <text x="58" y="151" fill="#b4bedb">Экспериментирую, собираю идеи шаг за шагом и делюсь результатом.</text>
+    <circle cx="42" cy="140" r="2.8" fill="#9a88ce"/>
+    <text x="58" y="145" fill="#aba4c4">Собираю всё шаг за шагом, пробую идеи и делюсь результатом.</text>
   </g>
 
-  <!-- Bottom mini highlight cards -->
-  <g transform="translate(36, 178)">
-    <rect x="0" y="0" width="238" height="58" rx="12" fill="url(#abTile)" stroke="#2b324e" stroke-width="1"/>
-    <text x="18" y="22" fill="#8f9abd" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10" letter-spacing="1.6">ВОЗРАСТ</text>
-    <text x="18" y="43" fill="#f0f3fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700">16 лет</text>
+  <!-- Soft borderless mini pills -->
+  <g transform="translate(38, 168)">
+    <rect x="0" y="0" width="236" height="50" rx="14" fill="#26203b"/>
+    <text x="18" y="20" fill="#938cad" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.4">ВОЗРАСТ</text>
+    <text x="18" y="38.5" fill="#edeaf6" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="700">16 лет</text>
 
-    <rect x="255" y="0" width="238" height="58" rx="12" fill="url(#abTile)" stroke="#2b324e" stroke-width="1"/>
-    <text x="273" y="22" fill="#8f9abd" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10" letter-spacing="1.6">РОЛЬ</text>
-    <text x="273" y="43" fill="#c9b8ff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700">Инди-разработчик</text>
+    <rect x="254" y="0" width="236" height="50" rx="14" fill="#26203b"/>
+    <text x="272" y="20" fill="#938cad" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.4">РОЛЬ</text>
+    <text x="272" y="38.5" fill="#b9a6ea" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="700">Инди-разработчик</text>
 
-    <rect x="510" y="0" width="238" height="58" rx="12" fill="url(#abTile)" stroke="#2b324e" stroke-width="1"/>
-    <text x="528" y="22" fill="#8f9abd" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10" letter-spacing="1.6">СЕЙЧАС В РАБОТЕ</text>
-    <text x="528" y="43" fill="#e6b8cb" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700">Своя игра · Вайбкодинг</text>
+    <rect x="508" y="0" width="236" height="50" rx="14" fill="#26203b"/>
+    <text x="526" y="20" fill="#938cad" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.4">В РАБОТЕ</text>
+    <text x="526" y="38.5" fill="#e6b8cb" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="700">Своя игра · Вайбкодинг</text>
   </g>
 </svg>
